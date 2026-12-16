@@ -114,6 +114,7 @@ body .skip-link.screen-reader-text:focus {
 	}
 }
 
+.wp-site-blocks > footer.wp-block-template-part,
 .wp-site-blocks > header.wp-block-template-part + * {
 	margin-block-start: 0;
 }
@@ -463,7 +464,8 @@ body .skip-link.screen-reader-text:focus {
 	border: 1px solid var(--wp--preset--color--border);
 }
 
-.wp-block-post-template .is-style-devfolio-card {
+.wp-block-post-template .is-style-devfolio-card,
+.wp-block-column > :is(.is-style-devfolio-card, .is-style-devfolio-card-accent):only-child {
 	height: 100%;
 }
 
@@ -566,18 +568,6 @@ body .skip-link.screen-reader-text:focus {
 	}
 }
 
-@keyframes devfolio-rise {
-	from {
-		opacity: 0;
-		transform: translateY(18px);
-	}
-
-	to {
-		opacity: 1;
-		transform: none;
-	}
-}
-
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;
@@ -585,15 +575,6 @@ body .skip-link.screen-reader-text:focus {
 
 	.is-style-devfolio-card:hover {
 		translate: 0 -3px;
-	}
-
-	/* Cards gently rise into view on the front end, in supporting browsers. */
-	@supports (animation-timeline: view()) {
-		body:not(.editor-styles-wrapper) :is(.is-style-devfolio-card, .is-style-devfolio-card-accent, .is-style-devfolio-window) {
-			animation: devfolio-rise linear both;
-			animation-timeline: view();
-			animation-range: entry 0% entry 40%;
-		}
 	}
 }
 
