@@ -16,8 +16,8 @@
 <p class="is-style-devfolio-eyebrow"><?php echo esc_html__( 'Error 404', 'devfolio' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":1,"className":"is-style-devfolio-gradient-text","style":{"typography":{"lineHeight":"0.95","letterSpacing":"-0.05em"}},"fontSize":"display"} -->
-<h1 class="wp-block-heading is-style-devfolio-gradient-text has-display-font-size" style="letter-spacing:-0.05em;line-height:0.95"><?php echo esc_html__( 'Page not found.', 'devfolio' ); ?></h1>
+<!-- wp:heading {"level":1,"className":"is-style-devfolio-gradient-text","style":{"typography":{"lineHeight":"1.05","letterSpacing":"-0.05em"}},"fontSize":"display"} -->
+<h1 class="wp-block-heading is-style-devfolio-gradient-text has-display-font-size" style="letter-spacing:-0.05em;line-height:1.05"><?php echo esc_html__( 'Page not found.', 'devfolio' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-2","fontSize":"large"} -->

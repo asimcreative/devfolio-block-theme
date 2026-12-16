@@ -232,6 +232,8 @@ body .skip-link.screen-reader-text:focus {
 		-webkit-background-clip: text;
 		background-clip: text;
 		-webkit-text-fill-color: transparent;
+		/* Leave room for descenders, which background-clip would otherwise cut. */
+		padding-block-end: 0.08em;
 	}
 }
 
