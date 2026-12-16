@@ -183,6 +183,10 @@ Licence texts for each font are in `assets/fonts/*/OFL.txt`.
 
 Issues and pull requests are welcome. Please run `npm test` before opening a pull request, and check your changes in both the default and the Light variation.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 Devfolio is free software, released under the [GNU General Public License v2 or later](LICENSE).

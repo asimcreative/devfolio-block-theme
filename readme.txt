@@ -3,7 +3,7 @@ Contributors: asimcreative
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: full-site-editing, block-patterns, block-styles, style-variations, portfolio, blog, one-column, wide-blocks, custom-colors, editor-style, translation-ready
@@ -46,6 +46,9 @@ No. The contact pattern uses email (mailto) links. You can add any form block yo
 Go to Appearance > Editor > Styles and choose the Light, Midnight Blue or Sand variation.
 
 == Changelog ==
+
+= 1.0.1 =
+* Added CHANGELOG.md with the full release history.
 
 = 1.0.0 =
 * Initial release.
