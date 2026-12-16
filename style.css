@@ -1,0 +1,21 @@
+/*
+Theme Name: Devfolio
+Theme URI: https://github.com/asimcreative/devfolio-block-theme
+Author: Muhammad Asim Saleem
+Author URI: https://www.asimsaleem.dev
+Description: Devfolio is a modern, dark-first block theme for developers, freelancers and small agencies. It pairs an emerald-on-black design with crisp typography, bundled open-source fonts, three extra style variations (Light, Midnight Blue and Sand) and a library of ready-made sections: hero, services, case studies, tech stack, stats, testimonials, pricing, process, FAQ, contact and more. Build a portfolio or studio site in minutes, entirely from the Site Editor, with no plugins required.
+Requires at least: 6.5
+Tested up to: 7.2
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: devfolio
+Tags: full-site-editing, block-patterns, block-styles, style-variations, template-editing, full-width-template, editor-style, custom-colors, featured-images, threaded-comments, translation-ready, wide-blocks, one-column, grid-layout, portfolio, blog
+*/
+
+/*
+ * Devfolio keeps its design in theme.json and assets/css/theme.css.
+ * This file only carries the theme header; WordPress does not need any
+ * rules here. Add custom CSS from Appearance > Editor > Styles > Additional CSS.
+ */
