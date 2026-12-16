@@ -119,6 +119,11 @@ body .skip-link.screen-reader-text:focus {
 	margin-block-start: 0;
 }
 
+/* Keep in-page anchors clear of the sticky header. */
+:where(.wp-site-blocks) [id] {
+	scroll-margin-top: 5.5rem;
+}
+
 .wp-block-navigation .wp-block-navigation-item__content {
 	transition: color var(--wp--custom--transition);
 }
@@ -486,12 +491,39 @@ body .skip-link.screen-reader-text:focus {
 	color: var(--wp--preset--color--contrast);
 }
 
+.wp-block-social-links.is-style-logos-only:not(.has-icon-color) .wp-social-link {
+	color: var(--wp--preset--color--contrast-2);
+}
+
+.wp-block-social-links.is-style-logos-only:not(.has-icon-color) .wp-social-link:hover {
+	color: var(--wp--preset--color--accent);
+}
+
 .wp-block-social-links .wp-social-link {
 	transition: transform var(--wp--custom--transition), opacity var(--wp--custom--transition);
 }
 
 .wp-block-social-links .wp-social-link:hover {
 	transform: translateY(-2px);
+}
+
+/* Plain link list used in the footer columns. */
+.devfolio-link-list {
+	padding-inline-start: 0;
+	list-style: none;
+}
+
+.devfolio-link-list > li + li {
+	margin-block-start: 0.5em;
+}
+
+.devfolio-link-list a {
+	color: var(--wp--preset--color--contrast-2);
+	text-decoration: none;
+}
+
+.devfolio-link-list a:hover {
+	color: var(--wp--preset--color--contrast);
 }
 
 /* -------------------------------------------------------------------------
