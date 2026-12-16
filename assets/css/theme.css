@@ -15,7 +15,6 @@ body {
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
 	text-rendering: optimizeLegibility;
-	font-feature-settings: "cv11", "ss01";
 }
 
 ::selection {
@@ -535,6 +534,7 @@ body .skip-link.screen-reader-text:focus {
 /* Plain link list used in the footer columns. */
 .devfolio-link-list {
 	padding-inline-start: 0;
+	color: var(--wp--preset--color--contrast-2);
 	list-style: none;
 }
 
