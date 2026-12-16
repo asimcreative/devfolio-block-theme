@@ -468,6 +468,31 @@ body .skip-link.screen-reader-text:focus {
 	height: 100%;
 }
 
+.devfolio-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+}
+
+.devfolio-tags .wp-block-post-terms__separator {
+	display: none;
+}
+
+.devfolio-tags a {
+	padding: 0.3em 0.8em;
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--radius--pill);
+	color: var(--wp--preset--color--contrast-2);
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: var(--wp--preset--font-size--x-small);
+	text-decoration: none;
+}
+
+.devfolio-tags a:hover {
+	border-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--contrast);
+}
+
 .wp-block-query-pagination a {
 	text-decoration: none;
 }
