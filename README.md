@@ -1,5 +1,7 @@
 # Devfolio: a WordPress block theme for developers
 
+[![CI](https://github.com/asimcreative/devfolio-block-theme/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/devfolio-block-theme/actions/workflows/ci.yml)
+
 **Devfolio** is a free, open-source WordPress block theme for developers, freelancers and small agencies. It is dark by default, with an emerald accent, sharp type and a code window in the hero. It also ships three more style variations and fourteen section patterns, so you can build a polished portfolio or studio site in the Site Editor in an afternoon.
 
 No page builder or extra plugins, and no fonts or scripts loaded from third-party servers. The theme is just blocks, `theme.json` and one small stylesheet.
