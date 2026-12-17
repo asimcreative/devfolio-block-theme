@@ -6,9 +6,9 @@ Requires PHP: 7.4
 Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: full-site-editing, block-patterns, block-styles, style-variations, portfolio, blog, one-column, wide-blocks, custom-colors, editor-style, translation-ready
+Tags: full-site-editing, block-patterns, style-variations, portfolio, blog
 
-A modern, dark-first block theme for developers, freelancers and small agencies.
+Free, dark-first WordPress block theme for developer and freelancer portfolios, with 14 section patterns and four style variations.
 
 == Description ==
 
@@ -33,17 +33,29 @@ Features:
 
 == Frequently Asked Questions ==
 
+= Is Devfolio free? =
+
+Yes. Devfolio is free and open source under the GNU General Public License v2 or later, and it needs no paid plugins.
+
+= Which WordPress and PHP versions does Devfolio support? =
+
+It needs WordPress 6.5 or newer and PHP 7.4 or newer, and it is tested up to WordPress 7.2. WordPress 6.6 or newer is recommended because theme.json uses schema version 3.
+
+= Do I need a page builder or any plugins? =
+
+No. Every template, header, footer and section is made of core blocks that you edit in Appearance > Editor, and the theme adds no JavaScript of its own.
+
+= Does Devfolio load Google Fonts? =
+
+No. Plus Jakarta Sans, Inter and JetBrains Mono are bundled as variable WOFF2 files and served from your own site.
+
 = How do I edit the front page? =
 
-Go to Appearance > Editor > Templates > Front Page. Every section is made of regular blocks you can edit, reorder or remove. More sections are available in the inserter under Patterns > Devfolio.
-
-= Does the contact section need a form plugin? =
-
-No. The contact pattern uses email (mailto) links. You can add any form block you like.
+Go to Appearance > Editor > Templates > Front Page. Every section is made of regular blocks you can edit, reorder or remove, and more sections are in the inserter under Patterns > Devfolio.
 
 = How do I switch to the light design? =
 
-Go to Appearance > Editor > Styles and choose the Light, Midnight Blue or Sand variation.
+Go to Appearance > Editor > Styles and choose the Light, Midnight Blue or Sand style variation.
 
 == Changelog ==
 
@@ -63,15 +75,9 @@ Initial release.
 Devfolio WordPress Theme, (C) 2026 Muhammad Asim Saleem.
 Devfolio is distributed under the terms of the GNU GPL.
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 2 of the License, or
-(at your option) any later version.
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the License, or (at your option) any later version.
 
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 This theme bundles the following third-party resources:
 

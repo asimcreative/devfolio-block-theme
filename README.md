@@ -1,12 +1,16 @@
-# Devfolio: a WordPress block theme for developers
+# Devfolio: free WordPress block theme for developer and freelancer portfolios
+
+**Devfolio** is a free, open-source WordPress block theme for developers, freelancers and small agencies that lets you build a portfolio or studio site in the Site Editor with ready-made section patterns. It is built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
+
+```bash
+wp theme install https://github.com/asimcreative/devfolio-block-theme/archive/refs/heads/main.zip --activate
+```
 
 [![CI](https://github.com/asimcreative/devfolio-block-theme/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/devfolio-block-theme/actions/workflows/ci.yml)
 
-**Devfolio** is a free, open-source WordPress block theme for developers, freelancers and small agencies. It is dark by default, with an emerald accent, sharp type and a code window in the hero. It also ships three more style variations and fourteen section patterns, so you can build a polished portfolio or studio site in the Site Editor in an afternoon.
+It is dark by default, with an emerald accent, sharp type and a code window in the hero. It also ships three more style variations and fourteen section patterns. No page builder or extra plugins, and no fonts or scripts loaded from third-party servers. The theme is just blocks, `theme.json` and one small stylesheet.
 
-No page builder or extra plugins, and no fonts or scripts loaded from third-party servers. The theme is just blocks, `theme.json` and one small stylesheet.
-
-![Devfolio front page](screenshot.png)
+![Devfolio WordPress block theme front page: dark portfolio hero with a code window and emerald accent](screenshot.png)
 
 ## Features
 
@@ -172,6 +176,32 @@ git archive --format=zip --prefix=devfolio/ -o devfolio.zip HEAD
 
 `theme.json` uses schema version 3, which WordPress introduced in 6.6. On WordPress 6.5 the theme still works, but a few v3-only settings are ignored, such as disabling the default font and spacing sizes. For the intended result, use WordPress 6.6 or newer.
 
+## FAQ
+
+### Is Devfolio free?
+
+Yes. Devfolio is free and open source under the GNU General Public License v2 or later, and it needs no paid plugins.
+
+### Which WordPress and PHP versions does Devfolio support?
+
+It needs WordPress 6.5 or newer and PHP 7.4 or newer, and it is tested up to WordPress 7.2. WordPress 6.6 or newer is recommended because `theme.json` uses schema version 3.
+
+### Do I need a page builder or any plugins?
+
+No. Every template, header, footer and section is made of core blocks that you edit in Appearance > Editor, and the theme adds no JavaScript of its own.
+
+### Does Devfolio load Google Fonts?
+
+No. Plus Jakarta Sans, Inter and JetBrains Mono are bundled as variable WOFF2 files and served from your own site.
+
+### How do I edit the front page?
+
+Go to Appearance > Editor > Templates > Front Page. Every section is made of regular blocks you can edit, reorder or remove, and more sections are in the inserter under Patterns > Devfolio.
+
+### How do I switch to the light design?
+
+Go to Appearance > Editor > Styles and choose the Light, Midnight Blue or Sand style variation.
+
 ## Credits
 
 - **Plus Jakarta Sans** by Tokotype: [github.com/tokotype/PlusJakartaSans](https://github.com/tokotype/PlusJakartaSans). SIL Open Font License 1.1.
@@ -193,4 +223,4 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 Devfolio is free software, released under the [GNU General Public License v2 or later](LICENSE).
 
-Made by [Muhammad Asim Saleem](https://www.asimsaleem.dev). If Devfolio helps you ship your site, consider giving the repository a star.
+Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev). If Devfolio helps you ship your site, consider giving the repository a star.
