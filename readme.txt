@@ -3,7 +3,7 @@ Contributors: asimcreative
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: full-site-editing, block-patterns, style-variations, portfolio, blog
@@ -59,6 +59,10 @@ Go to Appearance > Editor > Styles and choose the Light, Midnight Blue or Sand s
 
 == Changelog ==
 
+= 1.0.2 =
+* Fixed the mobile menu: it was squashed into the header bar and only the first link was partly visible.
+* Requires WordPress 6.6, which is what the theme.json version of the theme needs.
+
 = 1.0.1 =
 * Added CHANGELOG.md with the full release history.
 
@@ -66,6 +70,9 @@ Go to Appearance > Editor > Styles and choose the Light, Midnight Blue or Sand s
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Fixes the menu on phones. Requires WordPress 6.6 or later.
 
 = 1.0.0 =
 Initial release.
