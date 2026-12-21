@@ -39,7 +39,7 @@ Style variations:
 
 ## Requirements
 
-- WordPress 6.5 or newer (tested up to 7.2; WordPress 6.6+ recommended, see the notes below)
+- WordPress 6.6 or newer (tested up to 7.2, see the notes below)
 - PHP 7.4 or newer
 
 ## Installation
@@ -174,7 +174,7 @@ git archive --format=zip --prefix=devfolio/ -o devfolio.zip HEAD
 
 ### Notes on WordPress versions
 
-`theme.json` uses schema version 3, which WordPress introduced in 6.6. On WordPress 6.5 the theme still works, but a few v3-only settings are ignored, such as disabling the default font and spacing sizes. For the intended result, use WordPress 6.6 or newer.
+`theme.json` uses schema version 3, which WordPress introduced in 6.6, so that is the oldest version the theme asks for. WordPress 6.5 does not know the v3-only settings used here, such as disabling the default font and spacing sizes. WordPress reads `Requires at least` from `style.css` and does not install or activate the theme on an older version.
 
 ## FAQ
 
@@ -184,7 +184,7 @@ Yes. Devfolio is free and open source under the GNU General Public License v2 or
 
 ### Which WordPress and PHP versions does Devfolio support?
 
-It needs WordPress 6.5 or newer and PHP 7.4 or newer, and it is tested up to WordPress 7.2. WordPress 6.6 or newer is recommended because `theme.json` uses schema version 3.
+It needs WordPress 6.6 or newer, because `theme.json` uses schema version 3, and PHP 7.4 or newer. It is tested up to WordPress 7.2.
 
 ### Do I need a page builder or any plugins?
 
