@@ -102,8 +102,20 @@ body .skip-link.screen-reader-text:focus {
 	position: sticky;
 	top: 0;
 	z-index: 50;
-	background-color: color-mix(in srgb, var(--wp--preset--color--base) 80%, transparent);
 	border-bottom: 1px solid color-mix(in srgb, var(--wp--preset--color--border) 75%, transparent);
+}
+
+/*
+ * The blur sits on a pseudo-element. On the header itself, backdrop-filter
+ * would make it the containing block of the fixed mobile menu overlay and
+ * squash the open menu into the header bar.
+ */
+.wp-site-blocks > header.wp-block-template-part::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background-color: color-mix(in srgb, var(--wp--preset--color--base) 80%, transparent);
 	-webkit-backdrop-filter: saturate(160%) blur(14px);
 	backdrop-filter: saturate(160%) blur(14px);
 }

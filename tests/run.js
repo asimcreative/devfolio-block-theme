@@ -341,6 +341,33 @@ check( 'every palette meets WCAG AA contrast for text and buttons', () => {
 	return problems;
 } );
 
+check( 'the mobile menu overlay can cover the screen', () => {
+	const problems = [];
+	// These properties turn an element into the containing block of the
+	// position: fixed menu overlay inside it, which then only fills the header.
+	const css = read( 'assets/css/theme.css' ).replace( /\/\*[\s\S]*?\*\//g, '' );
+	for ( const [ , selector, body ] of css.matchAll( /([^{}]+)\{([^{}]*)\}/g ) ) {
+		const onHeader = selector.split( ',' ).some( ( s ) => /header\.wp-block-template-part$/.test( s.trim() ) );
+		const trap = body.match( /(?:^|[\s;-])(backdrop-filter|filter|transform|perspective|contain|will-change)\s*:/ );
+		if ( onHeader && trap ) {
+			problems.push( `theme.css: ${ trap[ 1 ] } on the header element` );
+		}
+	}
+	// WordPress uses the root padding in clamp(), where a unitless 0 is invalid.
+	for ( const [ side, value ] of Object.entries( themeJson.styles.spacing.padding ) ) {
+		if ( value === '0' ) {
+			problems.push( `theme.json: root padding ${ side } is "0", use "0px"` );
+		}
+	}
+	// Without these, core paints the open menu white in every style variation.
+	const nav = read( 'patterns/header.php' ).match( /wp:navigation (\{[^\n]*\}) -->/ );
+	const attrs = nav ? JSON.parse( nav[ 1 ] ) : {};
+	if ( ! attrs.overlayBackgroundColor || ! attrs.overlayTextColor ) {
+		problems.push( 'patterns/header.php: the navigation has no overlay colours' );
+	}
+	return problems;
+} );
+
 check( 'PHP files pass php -l', () => {
 	const probe = spawnSync( 'php', [ '-v' ], { encoding: 'utf8' } );
 	if ( probe.status !== 0 ) {

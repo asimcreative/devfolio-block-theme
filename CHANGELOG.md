@@ -2,6 +2,12 @@
 
 All notable changes to this theme are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the theme uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Mobile menu: the open menu was squashed into the header bar, so only the first link was partly visible. The header's `backdrop-filter` made it the containing block of the fixed menu overlay; the blur now sits on a pseudo-element. The open menu also uses the theme's background and text colours instead of white, and has its padding back (WordPress ignores the padding when the root padding in `theme.json` is a unitless `0`). A new check in `npm test` covers all three.
+
 ## 1.0.1 - 2026-12-16
 
 ### Added
