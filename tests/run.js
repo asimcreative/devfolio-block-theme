@@ -153,6 +153,33 @@ check( 'style.css has the required theme headers', () => {
 	return problems;
 } );
 
+check( 'version headers agree and match the theme.json schema', () => {
+	const css = read( 'style.css' );
+	const readme = read( 'readme.txt' );
+	const header = ( text, name ) => ( text.match( new RegExp( `^${ name }:\\s*(\\S+)`, 'm' ) ) || [] )[ 1 ];
+	const problems = [];
+	for ( const name of [ 'Requires at least', 'Tested up to', 'Requires PHP' ] ) {
+		if ( header( css, name ) !== header( readme, name ) ) {
+			problems.push( `${ name }: style.css has ${ header( css, name ) }, readme.txt has ${ header( readme, name ) }` );
+		}
+	}
+	const version = header( css, 'Version' );
+	for ( const [ where, value ] of [
+		[ 'readme.txt Stable tag', header( readme, 'Stable tag' ) ],
+		[ 'package.json version', JSON.parse( read( 'package.json' ) ).version ],
+	] ) {
+		if ( value !== version ) {
+			problems.push( `${ where } is ${ value }, style.css Version is ${ version }` );
+		}
+	}
+	// WordPress reads theme.json version 3 since 6.6.
+	const [ major, minor ] = ( header( css, 'Requires at least' ) || '0.0' ).split( '.' ).map( Number );
+	if ( themeJson.version === 3 && ( major < 6 || ( major === 6 && minor < 6 ) ) ) {
+		problems.push( `theme.json version 3 needs WordPress 6.6, the theme asks for ${ major }.${ minor }` );
+	}
+	return problems;
+} );
+
 check( 'every pattern has Title, Slug and Categories headers', () => {
 	const problems = [];
 	for ( const p of patterns ) {

@@ -7,6 +7,7 @@ All notable changes to this theme are documented in this file. The format is bas
 ### Fixed
 
 - Mobile menu: the open menu was squashed into the header bar, so only the first link was partly visible. The header's `backdrop-filter` made it the containing block of the fixed menu overlay; the blur now sits on a pseudo-element. The open menu also uses the theme's background and text colours instead of white, and has its padding back (WordPress ignores the padding when the root padding in `theme.json` is a unitless `0`). A new check in `npm test` covers all three.
+- The theme now asks for WordPress 6.6 instead of 6.5. `theme.json` uses schema version 3, which WordPress reads since 6.6; on 6.5 settings such as turning off the default font and spacing sizes were ignored. `npm test` now checks that the headers in `style.css`, `readme.txt` and `package.json` agree with each other and with the schema version.
 
 ## 1.0.1 - 2026-12-16
 

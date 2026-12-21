@@ -1,6 +1,6 @@
 === Devfolio ===
 Contributors: asimcreative
-Requires at least: 6.5
+Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.1
@@ -39,7 +39,7 @@ Yes. Devfolio is free and open source under the GNU General Public License v2 or
 
 = Which WordPress and PHP versions does Devfolio support? =
 
-It needs WordPress 6.5 or newer and PHP 7.4 or newer, and it is tested up to WordPress 7.2. WordPress 6.6 or newer is recommended because theme.json uses schema version 3.
+It needs WordPress 6.6 or newer, because theme.json uses schema version 3, and PHP 7.4 or newer. It is tested up to WordPress 7.2.
 
 = Do I need a page builder or any plugins? =
 
