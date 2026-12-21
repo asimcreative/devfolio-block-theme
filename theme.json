@@ -285,9 +285,9 @@
     "spacing": {
       "blockGap": "var(--wp--preset--spacing--30)",
       "padding": {
-        "top": "0",
+        "top": "0px",
         "right": "var(--wp--preset--spacing--40)",
-        "bottom": "0",
+        "bottom": "0px",
         "left": "var(--wp--preset--spacing--40)"
       }
     },
